@@ -1,0 +1,23 @@
+# 原始数据文件（体积过大）
+allndvi/
+PKU_GIMMS_NDVI_AVHRR_MODIS_consolidated_*/
+*.zip
+*.tif
+*.nc
+
+# 输出结果目录
+Resilience_Comparison/
+Resilience_Results/
+韧性结果/
+韧性结果_STL/
+
+# Python
+__pycache__/
+*.pyc
+
+# 本地配置
+.claude/
+.settings.local.json
+
+# 数据文档
+Readme_for_PKU_GIMMS_NDVI_Product_updated_20230817.pdf
